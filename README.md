@@ -4,7 +4,7 @@ Safe, idiomatic Rust bindings for the **Microsoft Flight Simulator 2024 (MSFS 20
 
 Write MSFS gauges and systems in Rust with safe, idiomatic wrappers over the entire WASM SDK surface — SimVars, Comm Bus, async HTTP, file I/O, NanoVG rendering, simulation events, the flow lifecycle, map view, airport charts, VFX, and the planned route.
 
-📖 **Full docs:** <https://infinity-simulations.com/docs/developer/getting-started>
+📖 **Full docs:** <https://infinitysim.xyz/docs/developer/getting-started>
 
 ---
 
@@ -37,7 +37,7 @@ The MSFS 2024 SDK itself is fetched on demand by the `infinity-msfs` CLI (see be
 
 ## Getting Started
 
-> The walkthrough below is the short version. For tutorials, configuration reference, and end-to-end project setup, see the full developer docs at **<https://infinity-simulations.com/docs/developer/getting-started>**.
+> The walkthrough below is the short version. For tutorials, configuration reference, and end-to-end project setup, see the full developer docs at **<https://infinitysim.xyz/docs/developer/getting-started>**.
 
 ### 1. Install the build CLI
 
