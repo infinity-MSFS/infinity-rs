@@ -1,3 +1,6 @@
+// Copyright (c) 2026 Infinity Simulations LLC.
+// SPDX-License-Identifier: MIT
+
 use proc_macro::TokenStream;
 use quote::{format_ident, quote};
 use syn::{

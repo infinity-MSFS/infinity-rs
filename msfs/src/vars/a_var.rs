@@ -1,3 +1,6 @@
+// Copyright (c) 2026 Infinity Simulations LLC.
+// SPDX-License-Identifier: MIT
+
 use crate::{
     sys::{
         FS_OBJECT_ID_USER_AIRCRAFT, FsAVarId, FsObjectId, FsVarError_FS_VAR_ERROR_NONE,

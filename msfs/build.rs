@@ -1,4 +1,7 @@
-﻿fn main() {
+﻿// Copyright (c) 2026 Infinity Simulations LLC.
+// SPDX-License-Identifier: MIT
+
+fn main() {
     let wasm = std::env::var("TARGET").unwrap().starts_with("wasm32-");
     let simconnect = std::env::var("CARGO_FEATURE_SIMCONNECT").is_ok();
     let msfs_sdk = infinity_rs_sdk::sdk_path().unwrap();

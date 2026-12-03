@@ -1,3 +1,6 @@
+// Copyright (c) 2026 Infinity Simulations LLC.
+// SPDX-License-Identifier: MIT
+
 use crate::nvg::color::Color;
 use crate::nvg::context::NvgContext;
 use crate::nvg::enums::Winding;

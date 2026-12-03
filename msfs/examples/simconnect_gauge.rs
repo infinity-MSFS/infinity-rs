@@ -1,3 +1,6 @@
+// Copyright (c) 2026 Infinity Simulations LLC.
+// SPDX-License-Identifier: MIT
+
 //! WASM gauge example: opens SimConnect from inside a panel.cfg-mounted gauge
 //! and mirrors the user aircraft's altitude into an LVar (`L:INFINITY_SC_ALT`).
 //!

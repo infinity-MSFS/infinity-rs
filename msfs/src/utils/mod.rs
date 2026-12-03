@@ -1,4 +1,7 @@
-﻿use crate::sys::{
+﻿// Copyright (c) 2026 Infinity Simulations LLC.
+// SPDX-License-Identifier: MIT
+
+use crate::sys::{
     FsCRC, FsVarParamArray, FsVarParamVariant, FsVarParamVariant__bindgen_ty_1,
     eFsVarParamType_FsVarParamTypeCRC, eFsVarParamType_FsVarParamTypeDouble,
     eFsVarParamType_FsVarParamTypeInteger, eFsVarParamType_FsVarParamTypeString,

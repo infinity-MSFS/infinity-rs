@@ -1,3 +1,6 @@
+// Copyright (c) 2026 Infinity Simulations LLC.
+// SPDX-License-Identifier: MIT
+
 // Example system that fetches JSON on comm bus command, stores it in a LVar and publishes the body to the comm bus when done.
 
 use infinity_rs::prelude::*;

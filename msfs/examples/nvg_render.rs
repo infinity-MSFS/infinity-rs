@@ -1,3 +1,6 @@
+// Copyright (c) 2026 Infinity Simulations LLC.
+// SPDX-License-Identifier: MIT
+
 //! # Example: Attitude Indicator (Rust port of the C++ SDK sample)
 //!
 //! Shows the full NVG lifecycle with `NvgContext::new(&ctx)`.

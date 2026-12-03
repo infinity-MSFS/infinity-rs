@@ -1,3 +1,6 @@
+// Copyright (c) 2026 Infinity Simulations LLC.
+// SPDX-License-Identifier: MIT
+
 //! Named MSFS key events.
 //!
 //! The MSFS gauge API identifies key events by the numeric `KEY_*` constants

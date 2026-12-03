@@ -1,3 +1,6 @@
+// Copyright (c) 2026 Infinity Simulations LLC.
+// SPDX-License-Identifier: MIT
+
 // This example demonstrates a click handler triggering a POST request, and then the comm bus receiving the response and broadcasting it to any gauges that want it.
 // A Lvar is set when request is pending and cleared when the response is received.
 

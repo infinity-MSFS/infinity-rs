@@ -1,3 +1,6 @@
+// Copyright (c) 2026 Infinity Simulations LLC.
+// SPDX-License-Identifier: MIT
+
 use crate::{
     sys::{FsLVarId, fsVarsLVarSet, fsVarsRegisterLVar},
     vars::{Var, VarKind},

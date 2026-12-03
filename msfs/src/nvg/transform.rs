@@ -1,3 +1,6 @@
+// Copyright (c) 2026 Infinity Simulations LLC.
+// SPDX-License-Identifier: MIT
+
 use crate::sys;
 
 /// A 2×3 affine transformation matrix stored as `[a, b, c, d, e, f]`.

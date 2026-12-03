@@ -1,3 +1,6 @@
+// Copyright (c) 2026 Infinity Simulations LLC.
+// SPDX-License-Identifier: MIT
+
 /// Vertical metrics returned by NvgContext::text_metrics.
 #[derive(Debug, Clone, Copy)]
 pub struct TextMetrics {

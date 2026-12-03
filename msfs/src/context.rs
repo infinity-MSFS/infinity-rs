@@ -1,3 +1,6 @@
+// Copyright (c) 2026 Infinity Simulations LLC.
+// SPDX-License-Identifier: MIT
+
 use crate::sys::FsContext;
 
 /// An opaque gauge/system context handle passed in by the MSFS host.

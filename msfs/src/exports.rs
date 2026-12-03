@@ -1,3 +1,6 @@
+// Copyright (c) 2026 Infinity Simulations LLC.
+// SPDX-License-Identifier: MIT
+
 // All paths inside the macro bodies below are written `$crate::…` so they
 // resolve at the call site; no top-level imports are needed here.
 

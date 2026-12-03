@@ -1,3 +1,8 @@
+/*
+ * Copyright (c) 2026 Infinity Simulations LLC.
+ * SPDX-License-Identifier: MIT
+ */
+
 // Intentionally empty.
 //
 // This file shadows <stdio.h> on bindgen's include path so SDK headers

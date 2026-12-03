@@ -1,3 +1,6 @@
+// Copyright (c) 2026 Infinity Simulations LLC.
+// SPDX-License-Identifier: MIT
+
 //! abstractions for file IO to feel more like rust and less like the raw C API
 //! # Examples
 //! ```no_run

@@ -1,3 +1,6 @@
+// Copyright (c) 2026 Infinity Simulations LLC.
+// SPDX-License-Identifier: MIT
+
 //! # Example: contrail VFX bound to the user aircraft
 //!
 //! Spawns a particle effect on the player's sim object during `init`, plays

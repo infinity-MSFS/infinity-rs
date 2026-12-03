@@ -1,4 +1,7 @@
-﻿pub mod a_var;
+﻿// Copyright (c) 2026 Infinity Simulations LLC.
+// SPDX-License-Identifier: MIT
+
+pub mod a_var;
 pub mod e_var;
 pub mod l_var;
 

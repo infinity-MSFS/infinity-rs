@@ -1,3 +1,6 @@
+// Copyright (c) 2026 Infinity Simulations LLC.
+// SPDX-License-Identifier: MIT
+
 //! Safe wrapper around the MSFS `fsMapView*` API.
 //!
 //! A [`MapView`] owns a host-side map texture identified by an [`sys::FsTextureId`].

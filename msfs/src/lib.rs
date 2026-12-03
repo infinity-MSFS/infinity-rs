@@ -1,3 +1,6 @@
+// Copyright (c) 2026 Infinity Simulations LLC.
+// SPDX-License-Identifier: MIT
+
 // `sys` is bindgen output mirroring C identifiers (camelCase types,
 // `dwFoo` fields, `Fs*_Fs*_*` enum constants). Allow them at the crate
 // root rather than peppering every match arm and accessor with attrs.

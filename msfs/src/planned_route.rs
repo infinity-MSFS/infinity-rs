@@ -1,3 +1,6 @@
+// Copyright (c) 2026 Infinity Simulations LLC.
+// SPDX-License-Identifier: MIT
+
 //! Safe wrapper around the MSFS `fsPlannedRoute*` API.
 //!
 //! Three primitives:

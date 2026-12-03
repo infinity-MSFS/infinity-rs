@@ -1,3 +1,6 @@
+// Copyright (c) 2026 Infinity Simulations LLC.
+// SPDX-License-Identifier: MIT
+
 //! # Example: Weather Radar gauge backed by `MapView`
 //!
 //! Creates a [`MapView`] sized to the gauge's framebuffer, configures it as a

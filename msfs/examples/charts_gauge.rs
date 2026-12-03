@@ -1,3 +1,6 @@
+// Copyright (c) 2026 Infinity Simulations LLC.
+// SPDX-License-Identifier: MIT
+
 //! # Example: Approach chart viewer gauge
 //!
 //! Walks the full Charts API in three async stages:

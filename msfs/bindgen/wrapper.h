@@ -1,4 +1,9 @@
-﻿#include <MSFS/Legacy/gauges.h>
+﻿/*
+ * Copyright (c) 2026 Infinity Simulations LLC.
+ * SPDX-License-Identifier: MIT
+ */
+
+#include <MSFS/Legacy/gauges.h>
 #include <MSFS/MSFS.h>
 #include <MSFS/MSFS_Render.h>
 #include <MSFS/MSFS_Network.h>

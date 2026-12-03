@@ -1,3 +1,6 @@
+// Copyright (c) 2026 Infinity Simulations LLC.
+// SPDX-License-Identifier: MIT
+
 //! Safe wrapper around the MSFS `fsVfx*` API.
 //!
 //! A [`VfxInstance`] is a host-owned visual effect (a particle graph asset

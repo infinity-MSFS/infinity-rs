@@ -1,3 +1,6 @@
+// Copyright (c) 2026 Infinity Simulations LLC.
+// SPDX-License-Identifier: MIT
+
 // This example shows how a user can click on a gauge and have it fire a comm bus event.
 
 use infinity_rs::prelude::*;

@@ -1,3 +1,6 @@
+// Copyright (c) 2026 Infinity Simulations LLC.
+// SPDX-License-Identifier: MIT
+
 //! Native SimConnect example: connects to a running MSFS instance and prints
 //! the user aircraft's altitude / airspeed / heading every sim frame.
 //!

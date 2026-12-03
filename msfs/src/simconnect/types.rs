@@ -1,3 +1,6 @@
+// Copyright (c) 2026 Infinity Simulations LLC.
+// SPDX-License-Identifier: MIT
+
 //! Strongly-typed ID newtypes, enum aliases and bitflags for SimConnect.
 
 use crate::sys;

@@ -1,3 +1,6 @@
+// Copyright (c) 2026 Infinity Simulations LLC.
+// SPDX-License-Identifier: MIT
+
 //! Safe view over the dispatch queue messages (`SIMCONNECT_RECV_*`).
 //!
 //! [`Recv`] borrows the message buffer owned by SimConnect, which lives until

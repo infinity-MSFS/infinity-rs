@@ -1,3 +1,6 @@
+// Copyright (c) 2026 Infinity Simulations LLC.
+// SPDX-License-Identifier: MIT
+
 use infinity_rs::{events, prelude::*, sys::*, utils::FsParamArg};
 
 pub struct EventSystem {

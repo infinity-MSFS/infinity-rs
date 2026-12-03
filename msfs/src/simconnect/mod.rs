@@ -1,3 +1,6 @@
+// Copyright (c) 2026 Infinity Simulations LLC.
+// SPDX-License-Identifier: MIT
+
 //! Safe, idiomatic Rust bindings for the MSFS [SimConnect SDK].
 //!
 //! Enable the `simconnect` cargo feature to compile this module. The same API

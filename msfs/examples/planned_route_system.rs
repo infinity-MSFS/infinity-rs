@@ -1,3 +1,6 @@
+// Copyright (c) 2026 Infinity Simulations LLC.
+// SPDX-License-Identifier: MIT
+
 //! # Example: planned-route relay system
 //!
 //! Subscribes to two channels of the EFB route API:

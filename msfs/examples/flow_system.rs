@@ -1,3 +1,6 @@
+// Copyright (c) 2026 Infinity Simulations LLC.
+// SPDX-License-Identifier: MIT
+
 use infinity_rs::prelude::*;
 use std::{cell::RefCell, rc::Rc};
 

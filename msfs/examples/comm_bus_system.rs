@@ -1,3 +1,6 @@
+// Copyright (c) 2026 Infinity Simulations LLC.
+// SPDX-License-Identifier: MIT
+
 use infinity_rs::prelude::*;
 
 const EVT_CMD: &str = "infinity.demo/system_cmd";

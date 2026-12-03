@@ -1,3 +1,6 @@
+// Copyright (c) 2026 Infinity Simulations LLC.
+// SPDX-License-Identifier: MIT
+
 //! This example demonstrates a variety of ways to interact with the vars API, including:
 //! - Creating `AVar` and `LVar`
 //! - Reading (default target + explicit target)
