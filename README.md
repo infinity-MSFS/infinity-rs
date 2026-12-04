@@ -174,6 +174,24 @@ infinity_rs::export_system!(
 );
 ```
 
+**Physics callbacks** — to run before or after the sim's physics step, implement `PhysicsUpdate` as well and name a companion system:
+
+```rust
+impl PhysicsUpdate for MySystem {
+    fn pre_physics_update(&mut self, ctx: &Context, dt: f32) -> bool { true }
+    fn post_physics_update(&mut self, ctx: &Context, dt: f32) -> bool { true }
+}
+
+infinity_rs::export_system!(
+    name    = my_system,
+    state   = MySystem,
+    ctor    = MySystem::new(),
+    physics = my_system_physics,
+);
+```
+
+Use this in place of the plain `export_system!` call. `my_system_physics` needs its own `[WASM_SYSTEM.N]` entry in `systems.cfg`; its callbacks share `my_system`'s state.
+
 **Gauge** — rendered panel element with optional mouse input:
 
 ```rust

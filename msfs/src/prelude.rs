@@ -2,7 +2,7 @@
 // SPDX-License-Identifier: MIT
 
 pub use crate::context::Context;
-pub use crate::modules::{Gauge, System};
+pub use crate::modules::{Gauge, PhysicsUpdate, System};
 
 pub use crate::comm_bus::{BroadcastFlags, Subscription, call as commbus_call};
 pub use crate::flow::{
